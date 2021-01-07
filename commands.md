@@ -1,7 +1,7 @@
 +help 
 
-  * -- listeaza toate comenzile din BOT
-
+  * -- listeaza toate comenzile din BOT 
+  * -- link spre discord bot commands
 +total
 
   *  -- listeaza totaluri de joburi in database si linkul spre toate joburile
