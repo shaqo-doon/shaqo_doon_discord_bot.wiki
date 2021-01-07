@@ -20,6 +20,9 @@
 
   * -- link spre un link de donatii
 
++team
+  * -- link to team page
+
 +contact
   daca vrei sa ne contactezi 
   * -- Google Form
